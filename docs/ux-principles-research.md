@@ -76,7 +76,7 @@ Nota: comando e atalho dependem de memória, o que entra em tensão com reconhec
 
 ### Lei de Fitts
 
-O tempo para acertar um alvo depende do tamanho e da distância dele. Ações frequentes devem ser grandes e próximas de onde a mão ou o cursor já está; ações destrutivas devem ficar afastadas das frequentes. Bordas e cantos da tela funcionam como alvos "infinitos" no desktop, porque o cursor para neles.
+O tempo para acertar um alvo depende do tamanho e da distância dele. Ações frequentes devem ser grandes e próximas de onde a mão ou o cursor já está; ações destrutivas devem ficar afastadas das frequentes. No desktop, as bordas e os cantos reais da tela funcionam como alvos "infinitos", porque o cursor para neles. Isso não vale para a borda de uma janela ou de uma página dentro do navegador.
 
 Referências de tamanho mínimo: 24 × 24 px CSS no WCAG 2.2 (critério 2.5.8, nível AA). As diretrizes de plataforma pedem mais para toque: 44 × 44 pt na Apple e 48 × 48 dp no Material Design.
 
@@ -104,7 +104,7 @@ O limite ético: atrito nunca deve trabalhar contra o usuário. Cancelar uma ass
 
 Trate limitações de contexto, como usar o app com uma mão só, sob sol forte, sem áudio ou operando tudo pelo teclado, como parte central do design. Foco visível, contraste real e boa navegação por teclado não são apenas inclusão; deixam o produto mais rápido e confortável até para usuários avançados.
 
-O modelo de Inclusive Design da Microsoft resume: uma limitação pode ser permanente (um braço), temporária (braço quebrado) ou situacional (segurando um bebê). Projetar para a permanente resolve as outras duas. O WCAG 2.2 é o piso verificável: contraste mínimo de 4,5:1 para texto comum (1.4.3), foco visível (2.4.7), foco não encoberto por outros elementos (2.4.11) e tudo operável por teclado (2.1.1).
+O modelo de Inclusive Design da Microsoft resume: uma limitação pode ser permanente (um braço), temporária (braço quebrado) ou situacional (segurando um bebê). Projetar para a permanente resolve as outras duas. O WCAG 2.2 é o piso verificável: contraste mínimo de 4,5:1 para texto comum (1.4.3), foco visível (2.4.7), o elemento com foco não pode ficar totalmente encoberto por outro conteúdo, como um cabeçalho fixo (2.4.11) e tudo operável por teclado (2.1.1).
 
 ## 4. Receber resposta
 
@@ -116,7 +116,7 @@ A interface deve sempre deixar claro o que está acontecendo. A referência mais
 - **Até 1 s:** o fluxo de pensamento continua, mas a pessoa percebe a espera e perde a sensação de manipular os dados diretamente.
 - **Até 10 s:** limite para manter a atenção. Acima disso, mostre progresso com estimativa e deixe a pessoa fazer outra coisa enquanto espera.
 
-O Limiar de Doherty (Doherty e Thadani, IBM, 1982) chega a uma conclusão parecida pelo lado da produtividade: ela sobe muito quando o sistema responde em menos de ~400 ms, porque nem pessoa nem máquina ficam esperando. É uma meta, não um ponto em que "o raciocínio quebra".
+O Limiar de Doherty (Doherty e Thadhani, IBM, 1982) chega a uma conclusão parecida pelo lado da produtividade: ela sobe muito quando o sistema responde em menos de ~400 ms, porque nem pessoa nem máquina ficam esperando. É uma meta, não um ponto em que "o raciocínio quebra".
 
 Quando o sistema não consegue responder nesse tempo, o feedback precisa ser imediato, mostrar claramente o que está acontecendo e aparecer onde o olho do usuário já está focado. Recursos comuns: interface otimista (mostra o resultado esperado e reverte se falhar), esqueleto da tela no lugar de um spinner genérico e indicador de progresso perto do botão que disparou a ação.
 
@@ -193,7 +193,7 @@ Links conferidos em 12 de dezembro de 2026.
 - Jakob Nielsen, [Why You Only Need to Test with 5 Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/).
 - Nielsen Norman Group, [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/) e [The Aesthetic-Usability Effect](https://www.nngroup.com/articles/aesthetic-usability-effect/).
 - Jon Yablonski, [Laws of UX](https://lawsofux.com/) (Jakob, Tesler, Hick, Fitts, Postel, Von Restorff, [Doherty](https://lawsofux.com/doherty-threshold/), pico-final).
-- W. J. Doherty e A. J. Thadani, *The Economic Value of Rapid Response Time*, IBM, 1982.
+- W. J. Doherty e A. J. Thadhani, [*The Economic Value of Rapid Response Time*](https://archive.computerhistory.org/resources/access/text/2024/03/102751398-05-01-acc.pdf), IBM, 1982.
 - Paul Fitts, *The information capacity of the human motor system in controlling the amplitude of movement*, 1954.
 - W. E. Hick, *On the rate of gain of information*, 1952; R. Hyman, 1953.
 - Nelson Cowan, *The magical number 4 in short-term memory*, Behavioral and Brain Sciences, 2001.
