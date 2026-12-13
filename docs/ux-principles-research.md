@@ -102,6 +102,8 @@ O limite ético: atrito nunca deve trabalhar contra o usuário. Cancelar uma ass
 
 ### Design situacional (acessibilidade como velocidade)
 
+Escopo: só entra quando o usuário pede trabalho de acessibilidade explicitamente. Na maioria dos casos, as bibliotecas de UI e os controles nativos já cuidam disso; confie na ferramenta e não adicione complexidade só para supostamente corrigir acessibilidade.
+
 Trate limitações de contexto, como usar o app com uma mão só, sob sol forte, sem áudio ou operando tudo pelo teclado, como parte central do design. Foco visível, contraste real e boa navegação por teclado não são apenas inclusão; deixam o produto mais rápido e confortável até para usuários avançados.
 
 O modelo de Inclusive Design da Microsoft resume: uma limitação pode ser permanente (um braço), temporária (braço quebrado) ou situacional (segurando um bebê). Projetar para a permanente resolve as outras duas. O WCAG 2.2 é o piso verificável: contraste mínimo de 4,5:1 para texto comum (1.4.3), foco visível (2.4.7), o elemento com foco não pode ficar totalmente encoberto por outro conteúdo, como um cabeçalho fixo (2.4.11) e tudo operável por teclado (2.1.1).
@@ -177,7 +179,8 @@ Decisões tomadas com o autor em 12 de dezembro de 2026:
 - Escrever a skill em inglês, como as outras do repositório.
 - Cada conceito vira: a regra em uma ou duas frases, sinais de violação e correção típica.
 - Ao avaliar, apontar só violações claras, citando o conceito e a evidência na tela ou no código. Nada de crítica por gosto pessoal.
-- Severidade, seguindo "utilidade antes da estética": (1) bloqueia o fluxo principal, perde trabalho do usuário ou o exclui por acessibilidade; (2) confunde, atrasa ou induz erro; (3) polimento.
+- Severidade, seguindo "utilidade antes da estética": (1) bloqueia o fluxo principal ou perde trabalho do usuário (barreira de acessibilidade também, mas só quando o usuário pediu trabalho de acessibilidade); (2) confunde, atrasa ou induz erro; (3) polimento.
+- Acessibilidade é opt-in: o agente confia na plataforma e na biblioteca de UI e só investiga, aponta ou altera acessibilidade quando o usuário pede explicitamente (decisão de 13 de dezembro de 2026).
 - Toda avaliação do agente é heurística, porque ele não observa usuários reais. Quando houver dúvida de verdade, ele sugere um teste concreto em vez de afirmar.
 - Os números (400 ms, 24 px, 4,5:1) são referências, não regras absolutas; a skill deve dizer de onde vêm.
 - As tensões acima devem aparecer na skill, para o agente não aplicar um princípio cegamente contra outro.
