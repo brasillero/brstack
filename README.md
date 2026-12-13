@@ -18,6 +18,7 @@ nothing here is magic. it's the stuff i kept repeating to my agents, written dow
 | [`sol-loop`](skills/sol-loop/SKILL.md) | "sol loop" | GPT Sol reviews your change in a loop: 3 rounds by default, up to 5 for security, auth, data loss or concurrency. Makes the smallest fixes, pushes back on scope creep, and reports what Sol changed. |
 | [`task-decisions`](skills/task-decisions/SKILL.md) | "Start notes for ABC-123" · "Record a decision" · "What's still open?" | Keeps a backlog and a decision log per task in `.task-decisions/`, in plain Markdown, so "why did we do this?" still has an answer next month. |
 | [`test-audit`](skills/test-audit/SKILL.md) | `/test-audit` · `$test-audit` (Codex) | Finds tests that protect nothing, slow tests, and gaps in coverage. Applies fixes and uses mutation testing to check that existing protections still hold. |
+| [`ux-principles`](skills/ux-principles/SKILL.md) | (automatic) · "Review the UX of this" · "Fix the friction in this flow" | Designs, evaluates, and fixes interfaces using 24 usability principles (not visual styling). Flags only clear violations by severity with screen or code evidence, weighs tradeoffs, and suggests concrete tests when unsure. |
 
 ## Install
 
